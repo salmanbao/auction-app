@@ -4,7 +4,7 @@
   "description": "A Node.js auction web application that demonstrates IBM Blockchain via REST APIs.",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "node init && node app.js"
   },
   "engines": {
     "node": "0.12.0"
